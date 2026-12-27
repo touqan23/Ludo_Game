@@ -1,0 +1,15 @@
+# ملفات NetBeans وملفات البناء
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+target/
+
+# ملفات نظام التشغيل و Java
+*.class
+*.jar
+*.war
+.DS_Store
+Thumbs.db
